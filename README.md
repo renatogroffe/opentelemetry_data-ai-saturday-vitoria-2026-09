@@ -1,8 +1,36 @@
 # opentelemetry_data-ai-saturday-vitoria-2026-09
-Conteúdos da apresentação "AI Gateways: mais segurança e maior governança em suas soluções de Inteligência Artificial!".
+Conteúdos da apresentação "Observabilidade Unificada com OpenTelemetry: monitorando interações entre aplicações e Bancos de Dados".
 
 Tecnologias: OpenTelemetry, Grafana, Docker, Kubernetes, Observabilidade, Monitoramento, DevOps, SRE, .NET, C#, ASP.NET Core, Node.js, Tempo, Loki, Prometheus...
 
 Exemplos utilizados:
 - API REST de contagem de acessos criada com .NET 10 + ASP.NET  e que acessa bases do PostgreSQL e MySQL: **https://github.com/renatogroffe/aspnetcore10-otel-grafana-tempo-loki-prometheus-postgres-mysql-testcontainers_contagemacessos**
 - Back-End criado em Node.js e que consome a API de contagem de acessos: **https://github.com/renatogroffe/nodejs-otel_apiconsumobackend-v2**
+
+---
+
+## Informações sobre o evento
+
+Título da apresentação: **Observabilidade Unificada com OpenTelemetry: monitorando interações entre aplicações e Bancos de Dados**
+
+Descritivo da apresentação: *Confira nesta apresentação o que são AI Gateways e de que maneira estas soluções podem contribuir para um trabalho mais seguro em projetos de Inteligência Artificial, gerenciando de integrações disponibilizadas sob a forma de MCP Servers ao acesso a Agents e modelos de AI!*
+
+Evento: **Data & AI Saturday Vitória 2026**
+
+Data: **19/09/2026 (sábado)**
+
+Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
+
+Número de participantes: **25 pessoas**
+
+Links do evento: **[Sympla](https://www.sympla.com.br/evento/data-ai-saturday-vitoria-2026-1156/3443729)** | **[TIES - Site](https://ties.dev.br/)** | **[Sessionize](https://sessionize.com/data-ai-saturday-vitoria-2026)** | **[Sessionize - Descritivo Palestras](https://sessionize.com/api/v2/7fy0yzsk/view/Sessions)** | **[Sessionize - Grade](https://sessionize.com/api/v2/7fy0yzsk/view/GridSmart)**
+
+Local: **UniSales - Centro Universitário Salesiano - Avenida Vitória, 950 - Forte São João - Vitória-ES - CEP: 29017-022**
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
+
+Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **Christyan Oliveira (TI-ES)**, ao **Luiz Vitor (Power Tunning)**, ao **Felipe Faria (AzureBrasil.cloud)**, ao **Renyo Borges (TI-ES)** e demais organizadores por todo o apoio para que eu partipasse como palestrante de mais uma edição do **Data & AI Saturday Vitória** em **Vitória**.
+
+---
