@@ -21,15 +21,13 @@ Data: **19/09/2026 (sábado)**
 
 Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
 
-Número de participantes: **25 pessoas**
+Número de participantes: **?? pessoas**
 
 Links do evento: **[Sympla](https://www.sympla.com.br/evento/data-ai-saturday-vitoria-2026-1156/3443729)** | **[TIES - Site](https://ties.dev.br/)** | **[Sessionize](https://sessionize.com/data-ai-saturday-vitoria-2026)** | **[Sessionize - Descritivo Palestras](https://sessionize.com/api/v2/7fy0yzsk/view/Sessions)** | **[Sessionize - Grade](https://sessionize.com/api/v2/7fy0yzsk/view/GridSmart)**
 
 Local: **UniSales - Centro Universitário Salesiano - Avenida Vitória, 950 - Forte São João - Vitória-ES - CEP: 29017-022**
 
 Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
-
-Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
 Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **Christyan Oliveira (TI-ES)**, ao **Luiz Vitor (Power Tunning)**, ao **Felipe Faria (AzureBrasil.cloud)**, ao **Renyo Borges (TI-ES)** e demais organizadores por todo o apoio para que eu partipasse como palestrante de mais uma edição do **Data & AI Saturday Vitória** em **Vitória**.
 
