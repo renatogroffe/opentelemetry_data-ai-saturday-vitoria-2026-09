@@ -13,7 +13,7 @@ Exemplos utilizados:
 
 Título da apresentação: **Observabilidade Unificada com OpenTelemetry: monitorando interações entre aplicações e Bancos de Dados**
 
-Descritivo da apresentação: *Confira nesta apresentação o que são AI Gateways e de que maneira estas soluções podem contribuir para um trabalho mais seguro em projetos de Inteligência Artificial, gerenciando de integrações disponibilizadas sob a forma de MCP Servers ao acesso a Agents e modelos de AI!*
+Descritivo da apresentação: *Confira nesta apresentação como implementar práticas de observabilidade em suas aplicações, tirando proveito para isto do projeto OpenTelemetry (uma das iniciativas mantidas pela CNCF - Cloud Native Computing Foundation) e do seu suporte a diversas stacks de desenvolvimento - .NET, Java, Node.js... Saiba como monitorar a comunicação entre aplicações construídas em diferentes linguagens/plataformas e que dependam de variadas tecnologias de bancos de dados (SQL Server, PostgreSQL, MySQL, Oracle, Redis...), através do uso de tracing distribuído e da possibilidade de integração com soluções como Grafana, Jaeger, Elastic APM... E tudo isso com pouquíssimas linhas de código!*
 
 Evento: **Data & AI Saturday Vitória 2026**
 
