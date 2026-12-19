@@ -33,6 +33,23 @@ Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **C
 
 ---
 
+![Renato palestrando 1](img/otel-01.jpeg)
+
+![Renato palestrando 2](img/otel-03.jpeg)
+
+![Renato palestrando 3](img/otel-07.jpeg)
+
+
+10
+
+11
+
+12
+
+15
+
+18
+
 ![Grade do Evento](img/grade-01.png)
 
 ![Descritivo da Palestra](img/descritivo-01.png)
