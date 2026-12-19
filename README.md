@@ -21,7 +21,7 @@ Data: **19/09/2026 (sábado)**
 
 Tecnologias e tópicos abordados: **OpenTelemetry, Observabilidade, tecnologias cloud native, containers, Docker, Docker Compose, Kubernetes, Grafana, Grafana Tempo, Loki, Grafana Alloy, Application Insights, Azure Monitor, Jaeger, Zipkin, Elastic APM, .NET, ASP.NET Core, Java, Spring Boot, Apache Camel, Node.js, Visual Studio Code, Linux, Python, FastAPI, PostgreSQL, MySQL, SQL Server, Oracle, Redis, MongoDB...**
 
-Número de participantes: **?? pessoas**
+Número de participantes: **24 pessoas**
 
 Links do evento: **[Sympla](https://www.sympla.com.br/evento/data-ai-saturday-vitoria-2026-1156/3443729)** | **[TIES - Site](https://ties.dev.br/)** | **[Sessionize](https://sessionize.com/data-ai-saturday-vitoria-2026)** | **[Sessionize - Descritivo Palestras](https://sessionize.com/api/v2/7fy0yzsk/view/Sessions)** | **[Sessionize - Grade](https://sessionize.com/api/v2/7fy0yzsk/view/GridSmart)**
 
