@@ -29,6 +29,6 @@ Local: **UniSales - Centro Universitário Salesiano - Avenida Vitória, 950 - Fo
 
 Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
-Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **Christyan Oliveira (TI-ES)**, ao **Luiz Vitor (Power Tunning)**, ao **Felipe Faria (AzureBrasil.cloud)**, ao **Renyo Borges (TI-ES)** e demais organizadores por todo o apoio para que eu partipasse como palestrante de mais uma edição do **Data & AI Saturday Vitória** em **Vitória**.
+Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **Christyan Oliveira (TI-ES)**, ao **Luiz Vitor (Power Tunning)**, ao **Felipe Faria (AzureBrasil.cloud)**, ao **Renyo Borges (TI-ES)** e demais organizadores por todo o apoio para que eu partipasse como palestrante de mais uma edição do **Data & AI Saturday** em **Vitória**.
 
 ---
